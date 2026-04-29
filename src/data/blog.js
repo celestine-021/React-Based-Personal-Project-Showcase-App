@@ -1,6 +1,6 @@
 const blog = {
-  name: "Updated Blog Title",
-  about: "This is my updated blog about learning React.",
+  name: "Phoenix Persona",
+  about: "",
   image: "https://via.placeholder.com/200",
   posts: [
     {

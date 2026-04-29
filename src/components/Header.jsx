@@ -10,8 +10,11 @@ import React from 'react';
  */
 function Header({ name }) {
   return (
-    <header>
-      <h1>{name}</h1>
+    <header className="page-header">
+      <div className="page-header__content">
+        <span className="page-header__badge">My Persona</span>
+        <h1>{name}</h1>
+      </div>
     </header>
   );
 }

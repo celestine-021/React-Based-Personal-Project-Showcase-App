@@ -13,16 +13,21 @@ import Article from "./Article";
  */
 function ArticleList({ posts }) {
   return (
-    <main>
-      {posts.map((post) => (
-        <Article
-          key={post.id}  // Unique key required by React for list rendering
-          title={post.title}
-          date={post.date}
-          preview={post.preview}
-        />
-      ))}
-    </main>
+    <section className="article-list">
+      <div className="article-list__header">
+        <h2>Latest Posts</h2>
+      </div>
+      <div className="article-list__grid">
+        {posts.map((post) => (
+          <Article
+            key={post.id}  // Unique key required by React for list rendering
+            title={post.title}
+            date={post.date}
+            preview={post.preview}
+          />
+        ))}
+      </div>
+    </section>
   );
 }
 

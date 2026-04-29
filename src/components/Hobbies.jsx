@@ -13,35 +13,34 @@ class Hobbies extends Component {
         "Gaming",
         "Cooking",
         "Photography",
-        "Dancing"
+        "Dancing",
+        "Writing",
+        "Gardening"
       ]
     };
   }
 
   render() {
     return (
-      <div>
-        <h2>My Hobbies</h2>
-        <ul>
+      <section className="hobbies-section">
+        <div className="hobbies-heading">
+          <h2>My Hobbies</h2>
+        </div>
+        <ul className="hobbies-list">
           {this.state.hobbies.map((hobby, index) => {
-            // Highlight last 4 hobbies
             const isLastFour = index >= this.state.hobbies.length - 4;
 
             return (
               <li
                 key={index}
-                style={{
-                  backgroundColor: isLastFour ? "lightblue" : "transparent",
-                  padding: "5px",
-                  margin: "5px"
-                }}
+                className={isLastFour ? 'hobby-item hobby-item--highlight' : 'hobby-item'}
               >
                 {hobby}
               </li>
             );
           })}
         </ul>
-      </div>
+      </section>
     );
   }
 }
