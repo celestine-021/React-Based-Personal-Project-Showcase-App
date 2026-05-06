@@ -1,8 +1,8 @@
 function Home() {
   return (
-    <div>
-      <h1>My Product Page</h1>
-      <p>Welcome to my product management system.</p>
+    <div style={{ padding: "20px" }}>
+      <h1>Project Showcase Dashboard</h1>
+      <p>My Project home page</p>
     </div>
   );
 }

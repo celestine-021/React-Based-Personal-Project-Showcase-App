@@ -1,39 +1,29 @@
 {
-  "products": [
+  "projects": [
     {
       "id": "1",
-      "name": "Phone",
-      "price": 20000
+      "title": "Portfolio Website",
+      "description": "My personal project showcase built with React"
     },
     {
-      "name": "fridge",
-      "price": "35000",
-      "id": "cQuV7suTTi0"
+      "id": "2",
+      "title": "Todo App",
+      "description": "Simple task management application"
     },
     {
-      "name": "microwave",
-      "price": 5000,
-      "id": "J4kivf-U_pg"
+      "title": "celestine",
+      "description": "me",
+      "id": "RlwIkEVyQoc"
     },
     {
-      "name": "mini freezer",
-      "price": 12000,
-      "id": "7y_xo09nUbo"
+      "title": "legos",
+      "description": "bricks company",
+      "id": "xGTI6Iqhav4"
     },
     {
-      "name": "laptop",
-      "price": 40000,
-      "id": "rPkyokkZ3s8"
-    },
-    {
-      "name": "airpods",
-      "price": "600",
-      "id": "F9oRsB9RPGM"
-    },
-    {
-      "name": "maryjaneshoes",
-      "price": 450,
-      "id": "LuDU7TuiGcE"
+      "title": "moringa",
+      "description": "institution",
+      "id": "Joo4B91tgRU"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

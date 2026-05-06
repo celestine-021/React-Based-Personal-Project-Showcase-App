@@ -1,80 +1,91 @@
-body {
+* {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f6f8;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
 }
 
-/* LAYOUT */
-.container {
-  margin-left: 240px;
-  padding: 20px;
+body {
+  background: #ffffff; /* white background */
+  color: #333;
 }
 
-/* SIDEBAR */
-.sidebar {
-  width: 220px;
-  background: #0f172a;
-  color: white;
-  height: 100vh;
-  padding: 20px;
-  position: fixed;
+/* NAVBAR */
+nav {
   display: flex;
-  flex-direction: column;
+  gap: 20px;
+  padding: 15px 20px;
+  background: #ffe4ec; /* soft pink bar */
+  border-bottom: 1px solid #f3c1d4;
 }
 
-.sidebar h2 {
-  margin-bottom: 20px;
-}
-
-.sidebar a {
-  color: white;
+nav a {
   text-decoration: none;
-  padding: 10px;
-  margin-bottom: 8px;
-  border-radius: 6px;
+  color: #d34646;
+  font-weight: 600;
 }
 
-.sidebar a:hover {
-  background: #1e293b;
+nav a:hover {
+  color: #e75480;
 }
 
-/* CARD */
-.card {
-  background: white;
-  padding: 15px;
+/* PAGE WRAPPER */
+.page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* HEADINGS */
+h1 {
+  color: #e75480; /* pink */
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #000000; /* black */
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #444;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
   margin: 10px 0;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #e75480;
 }
 
 /* BUTTONS */
 button {
-  background: #2563eb;
-  color: white;
+  padding: 10px 15px;
+  margin-right: 8px;
   border: none;
-  padding: 8px 12px;
-  margin: 5px;
   border-radius: 6px;
+  background: #ffe4ec;
+  color: #333;
+  font-weight: bold;
   cursor: pointer;
 }
 
 button:hover {
-  background: #1d4ed8;
+  background: #f8c8d8;
 }
 
-button.delete {
-  background: #ef4444;
-}
-
-button.delete:hover {
-  background: #b91c1c;
-}
-
-/* INPUT */
-input {
-  padding: 10px;
-  width: 250px;
-  margin: 8px 0;
-  border: 1px solid #ccc;
-  border-radius: 6px;
+/* CARD */
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
 }
